@@ -1,0 +1,20 @@
+{
+  "name": "notes-postgres",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "sync": "node --env-file=.env scripts/sync.js",
+    "seed": "node --env-file=.env scripts/seed.js",
+    "test": "node --env-file=.env node_modules/jest/bin/jest.js --runInBand"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.13.0",
+    "sequelize": "^6.37.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.1.0"
+  }
+}

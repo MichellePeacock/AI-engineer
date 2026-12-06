@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact form demo</title>
+</head>
+<body>
+  <section id="contact">
+    <h2>Contact me</h2>
+    <!-- httpbin.org/post echoes back exactly what the browser sends -->
+    <form action="https://httpbin.org/post" method="post">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone">
+
+      <label for="reason">Reason for contact</label>
+      <select id="reason" name="reason">
+        <option value="job">Job opportunity</option>
+        <option value="project">Project enquiry</option>
+        <option value="other">Something else</option>
+      </select>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required minlength="20"></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+</body>
+</html>

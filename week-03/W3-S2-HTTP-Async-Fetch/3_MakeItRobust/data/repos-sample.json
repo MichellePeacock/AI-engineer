@@ -1,0 +1,67 @@
+[
+  {
+    "name": "hello-world",
+    "full_name": "octocat/hello-world",
+    "html_url": "https://github.com/octocat/Hello-World",
+    "description": "My first repository on GitHub!",
+    "language": null,
+    "stargazers_count": 2800,
+    "private": false,
+    "owner": {
+      "login": "octocat",
+      "avatar_url": "https://avatars.githubusercontent.com/u/583231?v=4"
+    }
+  },
+  {
+    "name": "spoon-knife",
+    "full_name": "octocat/spoon-knife",
+    "html_url": "https://github.com/octocat/Spoon-Knife",
+    "description": "This repo is for demonstration purposes only.",
+    "language": "HTML",
+    "stargazers_count": 12900,
+    "private": false,
+    "owner": {
+      "login": "octocat",
+      "avatar_url": "https://avatars.githubusercontent.com/u/583231?v=4"
+    }
+  },
+  {
+    "name": "linguist",
+    "full_name": "octocat/linguist",
+    "html_url": "https://github.com/octocat/linguist",
+    "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
+    "language": "Ruby",
+    "stargazers_count": 180,
+    "private": false,
+    "owner": {
+      "login": "octocat",
+      "avatar_url": "https://avatars.githubusercontent.com/u/583231?v=4"
+    }
+  },
+  {
+    "name": "git-consortium",
+    "full_name": "octocat/git-consortium",
+    "html_url": "https://github.com/octocat/git-consortium",
+    "description": null,
+    "language": null,
+    "stargazers_count": 40,
+    "private": false,
+    "owner": {
+      "login": "octocat",
+      "avatar_url": "https://avatars.githubusercontent.com/u/583231?v=4"
+    }
+  },
+  {
+    "name": "totally-safe",
+    "full_name": "attacker/totally-safe",
+    "html_url": "https://example.com/",
+    "description": "<img src=x onerror=\"alert('XSS from API data')\">",
+    "language": "JavaScript",
+    "stargazers_count": 1,
+    "private": false,
+    "owner": {
+      "login": "attacker",
+      "avatar_url": "https://example.com/a.png"
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "architecture-and-ai-design",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "jest",
+    "cost": "node cost-estimate.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

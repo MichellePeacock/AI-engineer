@@ -1,0 +1,15 @@
+# Secrets: never commit these
+.env
+.env.local
+
+# Dependencies (from week 5)
+node_modules/
+
+# Python (from week 4)
+__pycache__/
+.venv/
+
+# Operating system and editor clutter
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search history</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <h1>Search</h1>
+  <form id="search-form">
+    <label for="search-term">Search term</label>
+    <input id="search-term" type="text" placeholder="Enter a search term">
+    <button type="submit">Search</button>
+  </form>
+  <p id="search-error" class="error" aria-live="polite"></p>
+
+  <h2>Recent searches</h2>
+  <p>Click a search to remove it.</p>
+  <ul id="searches"></ul>
+</body>
+</html>

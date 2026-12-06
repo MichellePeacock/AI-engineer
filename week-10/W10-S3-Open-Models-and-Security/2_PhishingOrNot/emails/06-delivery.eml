@@ -1,0 +1,8 @@
+From: "Royal Mail" <tracking@royalmail.com>
+To: jordan@example.com
+Subject: Your parcel is on its way
+Authentication-Results: mx.example.com; spf=softfail smtp.mailfrom=bulk-sender.example; dkim=fail header.d=royalmail.com; dmarc=fail header.from=royalmail.com
+
+Your parcel could not be delivered. A redelivery fee of 1.45 pounds is due. Pay now to avoid your parcel being returned.
+
+https://royalmail-redelivery.example/pay

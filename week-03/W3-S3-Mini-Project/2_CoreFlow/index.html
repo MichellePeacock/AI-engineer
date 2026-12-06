@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post finder</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <h1>Post finder</h1>
+  <form id="search-form">
+    <label for="query">User id (1 to 10)</label>
+    <input id="query" type="text" inputmode="numeric">
+    <button type="submit">Find posts</button>
+  </form>
+  <p id="status" aria-live="polite"></p>
+  <section id="results"></section>
+</body>
+</html>

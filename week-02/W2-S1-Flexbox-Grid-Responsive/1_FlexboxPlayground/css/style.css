@@ -1,0 +1,40 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.nav {
+  padding: 16px 24px;
+  background: #1F1F1F;
+  /* TODO 1: put the logo on the left and the links on the right, vertically centred */
+}
+
+.logo,
+.nav-links a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.nav-links {
+  /* TODO 2: space the links out with gap instead of margins */
+}
+
+.hero {
+  height: 50vh;
+  background: #FFF8EC;
+  /* TODO 3: centre .hero-text horizontally AND vertically */
+}
+
+.cards {
+  padding: 24px;
+  /* TODO 4: put the cards in a row that wraps on narrow screens, with a 16px gap */
+}
+
+.card {
+  padding: 24px;
+  border: 2px solid #F5A623;
+  border-radius: 8px;
+  /* TODO 5: let each card grow, shrink, and start at 220px wide */
+}

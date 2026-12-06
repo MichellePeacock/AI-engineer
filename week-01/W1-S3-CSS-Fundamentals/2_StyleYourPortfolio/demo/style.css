@@ -1,0 +1,39 @@
+/* Reset: width includes padding and border */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Design tokens: change them here, the whole site follows */
+:root {
+  --brand: #F5A623;
+  --brand-deep: #E07D0C;
+  --ink: #1F1F1F;
+  --muted: #6B6B6B;
+  --bg-soft: #FFF8EC;
+}
+
+body {
+  margin: 0;
+  font-family: "Sora", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+header,
+section,
+footer {
+  padding: 32px 24px;
+}
+
+section:nth-of-type(even) {
+  background: var(--bg-soft);
+}
+
+a {
+  color: var(--brand-deep);
+}
+
+a:hover {
+  color: var(--ink);
+}

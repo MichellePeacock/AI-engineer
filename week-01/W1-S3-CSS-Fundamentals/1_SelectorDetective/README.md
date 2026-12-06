@@ -44,4 +44,4 @@ Write your prediction, the real answer and the reason under each puzzle.
 
 1. I predict the answer will be green as a class beats an element.
 2. I predict the answer will be red, as id beats a class.
-3. I predict the background colour will be #FFD18A as the last rule wins where specifiity ties.
+3. I predict the background colour will be #FFD18A as the last rule wins where specificity ties.

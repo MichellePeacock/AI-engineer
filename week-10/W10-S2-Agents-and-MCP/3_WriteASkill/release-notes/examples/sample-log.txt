@@ -1,0 +1,6 @@
+a1b2c3d feat(bookings): cancel a booking
+e4f5a6b fix: stop double bookings when two users book at once
+c7d8e9f Merge pull request #31 from team/search
+0a1b2c3 docs: add API contract for search
+4d5e6f7 feat: search bookings by guest name
+8a9b0c1 chore: update dependencies

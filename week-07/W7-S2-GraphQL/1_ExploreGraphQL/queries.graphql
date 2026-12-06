@@ -1,0 +1,14 @@
+# Run each query in the explorer at https://countries.trevorblades.com/graphql
+# and paste a short sample of the result under it as a comment.
+
+# 1. The name, capital, currency and emoji of the United Kingdom (code GB)
+
+# 2. Every continent's name and code
+
+# 3. Every country in Europe (continent code EU) with its name and emoji only
+
+# 4. With a variable $code: ID!, the name and languages of any country
+#    Variables: { "code": "JP" }
+
+# 5. With a variable, a continent with each of its countries' names and the names of their languages
+#    How much data would this take with REST?

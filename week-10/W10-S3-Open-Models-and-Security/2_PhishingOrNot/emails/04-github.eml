@@ -1,0 +1,8 @@
+From: GitHub <noreply@github.com>
+To: jordan@example.com
+Subject: [team/bookings] Pull request #31: Add booking search
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=github.com; dkim=pass header.d=github.com; dmarc=pass header.from=github.com
+
+Jordan requested your review on team/bookings#31.
+
+View it on GitHub: https://github.com/team/bookings/pull/31

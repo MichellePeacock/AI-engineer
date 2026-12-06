@@ -1,0 +1,14 @@
+{
+  "name": "products-and-reviews",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --env-file=.env node_modules/jest/bin/jest.js --runInBand"
+  },
+  "dependencies": {
+    "mongoose": "^8.18.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

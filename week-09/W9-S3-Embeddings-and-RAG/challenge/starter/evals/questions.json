@@ -1,0 +1,11 @@
+[
+  {
+    "question": "A question your data answers",
+    "expect_doc": "the-file-that-answers-it.md",
+    "expect_text": "a phrase the answer must contain"
+  },
+  {
+    "question": "A question your data doesn't answer",
+    "expect_idk": true
+  }
+]

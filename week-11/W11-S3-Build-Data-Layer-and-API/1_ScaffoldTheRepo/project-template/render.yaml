@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: project-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm ci
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - { key: CLIENT_ORIGINS, sync: false }
+      - { key: DATABASE_URL, sync: false }
+      - { key: JWT_SECRET, generateValue: true }
+      - { key: ANTHROPIC_API_KEY, sync: false }
+      - { key: ANTHROPIC_MODEL, value: claude-sonnet-5-5 }
+
+  - type: web
+    name: project-client
+    runtime: static
+    rootDir: client
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - { key: VITE_API_URL, sync: false }
+    routes:
+      - { type: rewrite, source: /*, destination: /index.html }

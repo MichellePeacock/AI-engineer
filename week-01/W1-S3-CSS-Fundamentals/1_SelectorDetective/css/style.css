@@ -1,0 +1,84 @@
+/* everything */
+* {
+  box-sizing: border-box;
+}
+
+/* element */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 24px;
+}
+
+/* class */
+.site-header {
+  background: #1F1F1F;
+  color: #FFFFFF;
+  padding: 16px;
+}
+
+/* element */
+nav a {
+  color: #F5A623;
+  margin-right: 12px;
+}
+
+/* pseudo-class */
+a:hover {
+  text-decoration: none;
+}
+
+/* element */
+a[href^="https"] {
+  font-style: italic;
+}
+
+/* id */
+#projects {
+  border-top: 2px solid #E2DACD;
+}
+
+/* pseudo-class */
+li:first-child {
+  font-weight: bold;
+}
+
+/* element and attribute */
+input[type="email"] {
+  border: 2px solid #F5A623;
+}
+
+/* element */
+/* Puzzle 1 */
+p {
+  color: blue;
+}
+
+/* class */
+.intro {
+  color: green;
+}
+
+/* id */
+/* Puzzle 2 */
+#about h2 {
+  color: red;
+}
+
+/* class */
+.section-title {
+  color: purple;
+}
+
+/* class */
+/* Puzzle 3 */
+.card {
+  background: #FFF8EC;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+/* class */
+.card {
+  background: #FFD18A;
+}

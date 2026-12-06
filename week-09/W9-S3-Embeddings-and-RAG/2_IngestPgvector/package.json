@@ -1,0 +1,18 @@
+{
+  "name": "ingest-pgvector",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --env-file-if-exists=.env node_modules/jest/bin/jest.js --runInBand",
+    "db:setup": "node --env-file=.env scripts/setup.js",
+    "ingest": "node --env-file=.env scripts/ingest.js",
+    "search": "node --env-file=.env scripts/search.js"
+  },
+  "dependencies": {
+    "pg": "^8.16.0",
+    "pgvector": "^0.2.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

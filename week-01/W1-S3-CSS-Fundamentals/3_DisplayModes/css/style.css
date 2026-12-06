@@ -1,0 +1,23 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 24px;
+}
+
+/* Bug 1: this note should be visible */
+.note {
+  display: none;
+  background: #FFF8EC;
+  padding: 12px;
+}
+
+/* Bug 2: these two items should sit side by side */
+.item {
+  display: block;
+  width: 45%;
+  padding: 16px;
+  border: 2px solid #F5A623;
+}

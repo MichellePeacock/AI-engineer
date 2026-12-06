@@ -1,0 +1,8 @@
+From: "Microsoft 365" <no-reply@rnicrosoft.com>
+To: jordan@example.com
+Subject: Action required: password expires today
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=rnicrosoft.com; dkim=pass header.d=rnicrosoft.com; dmarc=pass header.from=rnicrosoft.com
+
+Your password expires today. Keep your current password by signing in within the next hour.
+
+Sign in: https://rnicrosoft.com/login

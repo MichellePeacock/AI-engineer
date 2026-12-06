@@ -1,0 +1,21 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  color: #1F1F1F;
+  max-width: 900px;
+}
+
+input, button { font: inherit; padding: 8px 12px; }
+button { background: #F5A623; border: 0; border-radius: 6px; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: wait; }
+
+.error { color: #B3261E; }
+.card, .repo { border: 2px solid #F5A623; border-radius: 8px; padding: 16px; margin: 12px 0; }
+.highlight { background: #FFF8EC; border-left: 4px solid #F5A623; }
+.done { text-decoration: line-through; color: #6B6B6B; }
+
+#projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.tags { color: #6B6B6B; font-size: 0.9rem; }

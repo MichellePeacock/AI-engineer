@@ -1,0 +1,12 @@
+{
+  "usersPerDay": 50,
+  "requestsPerUser": 4,
+  "inputTokens": 3000,
+  "outputTokens": 400,
+  "models": [
+    "claude-sonnet-5-5",
+    "claude-haiku-4-5",
+    "claude-opus-5-5"
+  ],
+  "notes": "inputTokens includes the system prompt, retrieved chunks or tool definitions, and the conversation so far"
+}

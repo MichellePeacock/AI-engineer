@@ -1,0 +1,12 @@
+From: "Step8Up Accounts" <accounts@step8up.co.uk>
+Reply-To: accounts@step8up.co.uk
+To: jordan@example.com
+Subject: Your November invoice
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=step8up.co.uk; dkim=pass header.d=step8up.co.uk; dmarc=pass header.from=step8up.co.uk
+
+Hi Jordan,
+
+Your invoice for November is attached to your account. You can view it at https://step8up.co.uk/account/invoices.
+
+Thanks,
+Accounts

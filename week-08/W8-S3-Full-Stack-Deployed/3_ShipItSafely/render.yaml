@@ -1,0 +1,39 @@
+# Render Blueprint: New, then Blueprint, then pick this repo.
+# Values marked sync: false are typed into the Render dashboard, never committed.
+services:
+  - type: web
+    name: quotes-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm ci
+    startCommand: node server.js
+    healthCheckPath: /api/quote
+    envVars:
+      - key: CLIENT_ORIGINS
+        sync: false        # e.g. https://quotes-client.onrender.com
+      - key: QUOTES_API_URL
+        sync: false
+      - key: QUOTES_API_KEY
+        sync: false        # the secret: only ever set here
+
+  - type: web
+    name: quotes-client
+    runtime: static
+    rootDir: client
+    buildCommand: npm ci && npm run build && npm run scan
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_URL
+        sync: false        # e.g. https://quotes-api.onrender.com (public, so no secrets)
+    routes:
+      # Send every path to index.html, so React Router can handle /books/42 on refresh
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
