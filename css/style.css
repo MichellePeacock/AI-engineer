@@ -1,0 +1,204 @@
+@import url('https://googleapis.com');
+
+/* Brand Variables */
+:root {
+    --brand-color: #c2e9ff;
+    --brand-color-dark: #000000;
+    --brand-font: "Cinzel";
+    --background-color: #c2e9ff;
+    --text-color: #000000;
+    --font-family: sans-serif;
+    --link-color: #33064e;
+}
+
+/* Global box-sizing rule */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Main bodies of text style */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 10px;
+  padding: 20px;
+}
+
+/* Keep image size senisble so they don't consume page space */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-family: var(--brand-font);
+  color: var(--text-color);
+  margin-top: 8px;
+  padding-top: 0;
+  padding: 20px;
+  margin: 10px;
+}        
+
+/* 4. Header & Navigation (top of page) */
+header {
+  text-align: left; /* Was: center */
+  padding: 20px;
+  margin: 10px;
+  margin-bottom: -10px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 20px;
+  margin: 10px;
+  margin-bottom: -10px;
+  display: flex;
+  /* Removed: justify-content: center; */
+  gap: 2rem;
+}
+
+/* Navigation styles */
+nav a {
+  color: #03145e;
+  font-family: var(--font-family);
+  font-weight: bold;
+  text-decoration: none;
+  padding: 20px;
+  margin: 10px;
+  margin: top 0;
+}
+
+nav a:hover {
+    color: var(--link-color);
+    text-decoration: underline;
+  }
+
+/* All headings colour and font */
+h2, h3, h4, h5, h6 {
+  font-family: var(--font-family);
+  color: var(--text-color);
+  padding: 0;
+  margin: 0;
+}
+
+  /* 5. Main Content Sections (About, Projects, Interests, Contact) */
+main {
+  margin: 10px;
+  padding: 20px;
+  text-align: left;                          /* Forced left alignment */
+}
+
+section {
+  padding: 20px;
+  margin: 10px;
+  border: none; /* Removed individual borders & white background */
+}
+
+section ol {
+  list-style-type: numeric;
+  padding-left: 45px;
+}
+/* Added: hides empty <section></section> tags */
+section:empty {
+  display: none;
+}
+
+section img {
+  max-width: 350px;
+  margin: 10px 0; /* Was: 1.5rem auto 0 (changed 'auto' to '0' to left-align images) */
+}
+
+/* Added: ensures your real bullets under Interests stay visible */
+section ul {
+  list-style-type: disc;
+  padding-left: 40px; /* Added to ensure bullets are visible */
+}
+
+/* Card styles for all sections */
+.card   {
+  background-color: var(--brand-color);
+  width: 200px;
+  padding: 20px;
+  border: 5px solid var(--brand-color-dark);
+  margin: 10px;
+}
+
+/* 6. Contact Form & Fieldset */
+fieldset {
+  border: 2px solid var(--brand-color-dark);
+  padding: 20px;
+  text-align: left; /* Added so form labels & links aren't centered */
+}
+
+legend {
+  font-family: var(--brand-font);
+  font-weight: bold;
+  padding: 0 0.5rem;
+}
+
+form ul {
+  list-style: none;
+  padding-left: 25px;
+  margin: 0 0 16px 0;
+}
+
+form ul:last-of-type label {
+  display: inline-block;
+  margin-left: -35px;
+}
+
+form li {
+  list-style: none; /* Added to remove stray bullets on standalone <li> items */
+  margin: 10px;
+  margin-bottom: 12px;
+}
+
+/* Added so checkboxes & radio buttons stay beside their text instead of stacking */
+input[type="radio"],
+input[type="checkbox"] {
+  display: inline-block;
+  width: auto;
+  margin-left: 0px;
+  margin-right: 5px;
+}
+
+/* Put the Message box on its own line below its label */
+textarea {
+  display: block;
+  margin-left: 0px;
+  margin-right: 10px;
+}
+
+button,
+input[type="submit"] {
+  background-color: var(--brand-color-dark);
+  color: var(--brand-color);
+  font-weight: bold;
+  font-family: var(--brand-font);
+  padding: 9.6px 24px;
+  margin-top: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  background-color: var(--link-color);
+}
+
+footer {
+  text-align: left; /* Was: center */
+  padding: top 0;
+  margin-top: 8px;
+  border-top: none;
+}
+
+#noContact {
+  margin-left: 35px;
+  margin-right: 6px;
+}
