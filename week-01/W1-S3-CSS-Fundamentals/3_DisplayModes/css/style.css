@@ -9,7 +9,7 @@ body {
 
 /* Bug 1: this note should be visible */
 .note {
-  display: none;
+  display: block;
   background: #FFF8EC;
   padding: 12px;
 }
