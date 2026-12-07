@@ -16,7 +16,7 @@ body {
 
 /* Bug 2: these two items should sit side by side */
 .item {
-  display: block;
+  display: inline-block;
   width: 45%;
   padding: 16px;
   border: 2px solid #F5A623;
