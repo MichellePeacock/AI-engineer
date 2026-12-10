@@ -39,3 +39,7 @@ Then answer the three questions in the README and check each answer by changing 
 3. How would you keep a 16px gap between columns but have no gap between rows?
 
 Test each answer by changing the CSS, and write what you saw.
+ ## Answers 
+1. It means that you get a fixed sidebar and a flexible main area. If you change the 1fr to 500 px, it will add in another column that also shortens the length of the rows by one columns width.
+2. Auto determines the height of each row, as it makes the track fit it's contents. If you change 1fr to auto, it makes the header deeper and reduces the size of the sidebar/main area.
+3. You would use column-gap to create gaps between columns without creating gaps between rows.
