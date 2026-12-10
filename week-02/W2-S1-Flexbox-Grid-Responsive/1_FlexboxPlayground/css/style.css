@@ -8,6 +8,10 @@ body {
 .nav {
   padding: 16px 24px;
   background: #1F1F1F;
+  display: flex;
+  flex-direction: row; /* Has stacked the nav links in a row */
+  justify-content: space-between; /* Has applied space between the logo and the nav links */
+  align-items: center; /* Has vertically centred the text in the nav bar */
   /* TODO 1: put the logo on the left and the links on the right, vertically centred */
 }
 
@@ -19,16 +23,24 @@ body {
 
 .nav-links {
   /* TODO 2: space the links out with gap instead of margins */
+  display: flex;
+  gap: 24px;
 }
 
 .hero {
   height: 50vh;
   background: #FFF8EC;
+  display: flex;
+  justify-content: center; /* Has centre justified the content horizontally and vertically */
+  align-items: center; /* Has centred the content */
   /* TODO 3: centre .hero-text horizontally AND vertically */
 }
 
 .cards {
   padding: 24px;
+  display: flex;
+  flex-wrap: wrap; /* Allows the cards to wrap on narrow screens */
+  gap: 16px; /* Puts a 16px gap between the cards */
   /* TODO 4: put the cards in a row that wraps on narrow screens, with a 16px gap */
 }
 
@@ -36,5 +48,7 @@ body {
   padding: 24px;
   border: 2px solid #F5A623;
   border-radius: 8px;
+  display: flex; /* Showing the display type for clarity, but this is the default value */
+  flex-basis: 1 1 220px; /* TODO 5: let each card grow, shrink, and start at 220px wide */
   /* TODO 5: let each card grow, shrink, and start at 220px wide */
 }
